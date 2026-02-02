@@ -1,0 +1,36 @@
+echo "govind"
+name="govind"
+echo "hello, my name is $name"
+echo "what is your name?"
+read your_name
+echo "hello,Good afternoon $your_name"
+echo "today is $(TZ=Asia/Kolkata date)"
+for i in 1 2 3 4 5 6 
+do
+echo "Number $i"
+done
+count=1
+while [ $count -le 5 ]
+do
+echo "your count is $count"
+count=$((count+1))
+done
+score=91
+if [ $score -ge 33 ]
+then
+echo "passedd!!"
+else
+echo "failed!!"
+fi
+
+
+console.log("hei");
+console.log("hello world");
+const fs=require('fs');
+fs.writeFileSync('example.txt',"this is an example file created using Node.js",
+    function(e){
+        if(e) consloe.log("ye aaya error");
+        consloe.log("done");
+});
+consloe.log("file created successfully");
+consloe.log("file system operation completeed");
